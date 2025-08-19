@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\NEXT_RIDE\\CarRentalNETBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\models\\carrentalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:models\\carrentalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\services\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:services\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\services\\ifeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:services\\ifeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\repositories\\feedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:repositories\\feedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\repositories\\ifeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:repositories\\ifeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\dto\\feedbackdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:dto\\feedbackdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\carrentalnetbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:carrentalnetbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|e:\\next_ride\\carrentalnetbackend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C685622E-22A3-4295-AF37-F2500D1DBFAA}|CarRentalNETBackend.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAACkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:54:29.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedbackService.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Services\\FeedbackService.cs",
+              "RelativeDocumentMoniker": "Services\\FeedbackService.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Services\\FeedbackService.cs",
+              "RelativeToolTip": "Services\\FeedbackService.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:53:41.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IFeedbackService.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Services\\IFeedbackService.cs",
+              "RelativeDocumentMoniker": "Services\\IFeedbackService.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Services\\IFeedbackService.cs",
+              "RelativeToolTip": "Services\\IFeedbackService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:53:12.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FeedbackRepository.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Repositories\\FeedbackRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\FeedbackRepository.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Repositories\\FeedbackRepository.cs",
+              "RelativeToolTip": "Repositories\\FeedbackRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:51:45.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IFeedbackRepository.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Repositories\\IFeedbackRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IFeedbackRepository.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Repositories\\IFeedbackRepository.cs",
+              "RelativeToolTip": "Repositories\\IFeedbackRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:51:18.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FeedbackController.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "Controllers\\FeedbackController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:46:52.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarrentalContext.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Models\\CarrentalContext.cs",
+              "RelativeDocumentMoniker": "Models\\CarrentalContext.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Models\\CarrentalContext.cs",
+              "RelativeToolTip": "Models\\CarrentalContext.cs",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAIwCkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:45:24.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FeedbackDTO.cs",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\DTO\\FeedbackDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\FeedbackDTO.cs",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\DTO\\FeedbackDTO.cs",
+              "RelativeToolTip": "DTO\\FeedbackDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:50:12.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarRentalNETBackend.csproj",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\CarRentalNETBackend.csproj",
+              "RelativeDocumentMoniker": "CarRentalNETBackend.csproj",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\CarRentalNETBackend.csproj",
+              "RelativeToolTip": "CarRentalNETBackend.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T11:39:48.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T11:28:54.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\NEXT_RIDE\\CarRentalNETBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\NEXT_RIDE\\CarRentalNETBackend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T11:28:49.872Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
